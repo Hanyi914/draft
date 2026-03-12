@@ -1,0 +1,5 @@
+{
+  "name": "Admin Console",
+  "description": "Enterprise-grade dashboard for monitoring, task scheduling, asset management, and system configuration.",
+  "requestFramePermissions": []
+}
